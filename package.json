@@ -1,0 +1,16 @@
+{
+    "name": "izumo",
+    "version": "0.4.1",
+    "description": "WebSocket events for Hono on Durable Objects.",
+    "license": "MIT",
+    "files": [
+        "src"
+    ],
+    "type": "module",
+    "exports": {
+        ".": "./src/index.ts"
+    },
+    "peerDependencies": {
+        "hono": "^4.13.23"
+    }
+}
